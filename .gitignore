@@ -1,0 +1,67 @@
+# ==========================================
+# Python & UV (Virtual Environment)
+# ==========================================
+.venv/
+venv/
+env/
+.python-version
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test, Linting & Type Checking caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+wheels/
+
+# ==========================================
+# Environment & Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Database & Local Data
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+
+data/
+volumes/
+timescale_data/
+
+# ==========================================
+# Observability & Infrastructure
+# ==========================================
+prometheus-data/
+grafana-data/
+tempo-data/
+logs/
+*.log
+
+# ==========================================
+# Docker
+# ==========================================
+docker-compose.override.yml
+
+# ==========================================
+# IDE & OS
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
